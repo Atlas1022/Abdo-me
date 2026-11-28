@@ -886,7 +886,7 @@ export const statCards: StatItem[] = [
   {
     id: "s1",
     label: "Years of Experience",
-    value: 8,
+    value: 7,
     suffix: "+",
     description: "Building production software across AI, full-stack, and cloud engineering",
     Icon: BsAwardFill,
@@ -926,7 +926,7 @@ export const statCards: StatItem[] = [
   {
     id: "s6",
     label: "Engineers Led",
-    value: 8,
+    value: 3,
     suffix: "+",
     description: "Cross-functional engineering team at IntelliAI Solutions",
     Icon: BsPeopleFill,

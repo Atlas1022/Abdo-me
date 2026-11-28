@@ -5,7 +5,7 @@ import { motion } from "framer-motion"
 const infoItems = [
   { Icon: MdLocationOn, field: "Address",   value: "Giza, Giza, Egypt" },
   { Icon: MdEmail,      field: "Email",     value: "dolynster@gmail.com" },
-  { Icon: MdPhone,      field: "Phone",     value: "+593 991135866"        },
+  { Icon: MdPhone,      field: "Phone",     value: "+20 1069851658"        },
   { Icon: FaBriefcase,  field: "Freelance", value: "Available",  highlight: true },
 ]
 
