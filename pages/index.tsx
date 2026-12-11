@@ -19,7 +19,7 @@ const profileData = {
   name: "Abdelrahman Zaid",
   bio: "AI powered & Full Stack Developer with 7+ years of experience.",
   ownersPhoto: {
-    url: "/images/avatar.jpg",
+    url: "/images/avatar.png",
   },
   bgImages: [
     {

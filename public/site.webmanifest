@@ -1,11 +1,11 @@
 {
   "name": "Abdelrahman Zaid Portfolio",
-  "short_name": "TS Portfolio",
+  "short_name": "AZ Portfolio",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "/favicon.jpg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/jpg+svg+xml"
     }
   ],
   "theme_color": "#3b82f6",
